@@ -1,0 +1,14 @@
+# Автотест для сайта only.digital
+
+# Цель
+Проверить наличие футера и ключевых элементов на сайте [https://only.digital](https://only.digital).
+
+# Технологии
+- Python 3.x  
+- Selenium WebDriver  
+- ChromeDriver  
+
+# Запуск теста
+1. Установить зависимости:
+   ```bash
+   pip install selenium
