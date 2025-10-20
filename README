@@ -1,14 +1,24 @@
-# Автотест для сайта only.digital
+# Autotest: Проверка футера сайта [only.digital](https://only.digital)
 
-# Цель
-Проверить наличие футера и ключевых элементов на сайте [https://only.digital](https://only.digital).
+##  Цель проекта
+Разработать простой автоматизированный тест, который проверяет наличие футера и ключевых элементов на страницах сайта **only.digital**.  
+Цель — продемонстрировать базовые навыки написания автотестов с использованием **Selenium WebDriver** и **Python**.
 
-# Технологии
-- Python 3.x  
-- Selenium WebDriver  
-- ChromeDriver  
+---
 
-# Запуск теста
-1. Установить зависимости:
+## Используемые технологии
+- **Python 3.12**
+- **Selenium WebDriver**
+- **ChromeDriver**
+- **PyCharm Community Edition**
+
+---
+
+##  Как запустить тест локально
+
+1. Установите зависимости:
    ```bash
    pip install selenium
+2. Скачать Chrome Driver https://googlechromelabs.github.io/chrome-for-testing/ под вашу версию браузера
+3. Поместить в проект с рядом с файлом footer_test
+4. Запустить тест 
